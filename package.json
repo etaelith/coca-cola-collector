@@ -1,0 +1,44 @@
+{
+  "name": "archivo-cola",
+  "private": true,
+  "packageManager": "pnpm@10.5.2",
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "node --test tests/security.mjs",
+    "test:e2e": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "latest",
+    "@fontsource-variable/dm-sans": "latest",
+    "@fontsource-variable/source-serif-4": "latest",
+    "@hookform/resolvers": "latest",
+    "@radix-ui/react-slot": "latest",
+    "@supabase/supabase-js": "latest",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "leaflet": "latest",
+    "lucide-react": "latest",
+    "next": "latest",
+    "pdf-lib": "1.17.1",
+    "postgres": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-hook-form": "latest",
+    "sharp": "latest",
+    "tailwind-merge": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4",
+    "@types/leaflet": "latest",
+    "@types/node": "22",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "playwright": "latest",
+    "prettier": "3",
+    "tailwindcss": "4",
+    "typescript": "5.9.3"
+  }
+}
